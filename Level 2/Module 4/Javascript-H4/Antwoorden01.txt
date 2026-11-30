@@ -1,0 +1,4 @@
+1. Nee, er wordt een total berekend maar niks gecontroleerd
+2. Ja, de leeftijd wordt gecontroleerd
+3. Nee, er wordt alleen een naam variabele aangemaakt
+4. Ja, de user info wordt gecontroleerd
