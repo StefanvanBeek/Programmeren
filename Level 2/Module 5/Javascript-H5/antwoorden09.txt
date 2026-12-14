@@ -1,0 +1,3 @@
+12456
+
+continue slaat het getal over en break stopt bij dat getal
