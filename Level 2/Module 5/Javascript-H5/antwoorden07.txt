@@ -1,0 +1,5 @@
+1. For, je weet dat je hem 10 keer moet herhalen
+2. Do while, je moet minimaal 1 keer de leeftijd vragen
+3. For, je weet dat je de code 1000 keer moet uitvoeren
+4. While, Je weet niet wanneer de gebruiker stop klikt
+5. Do while, het menu wordt minimaal 1 keer getoond

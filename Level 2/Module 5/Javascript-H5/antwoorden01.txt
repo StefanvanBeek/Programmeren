@@ -1,0 +1,5 @@
+1. Ja, je herhaalt 50 keer
+2. Nee, Je doet maar 1 keer de berekening
+3. Ja, je gaat door alle producten heen
+4. Nee, je hoeft maar 1 controle te voeren
+5. Ja, je herhaalt meerdere berekeningen
