@@ -1,0 +1,39 @@
+<!DOCTYPE html>
+<html lang="en">
+<head>
+    <meta charset="UTF-8">
+    <meta name="viewport" content="width=device-width, initial-scale=1.0">
+    <title>Document</title>
+</head>
+<body>
+    <script>
+        let producten = [
+        { naam: "Laptop", prijs: 899, categorie: "Electronics" },
+        { naam: "Boek", prijs: 15, categorie: "Books" },
+        { naam: "Muis", prijs: 25, categorie: "Electronics" },
+        { naam: "Lamp", prijs: 45, categorie: "Furniture" },
+        { naam: "Toetsenbord", prijs: 75, categorie: "Electronics" }
+        ];
+
+        let Electronics = producten.filter(function(item) {
+            return item.categorie === "Electronics";
+        }).map(function(item) {
+            return item.naam;
+        })
+
+        console.log("Electronics: " + Electronics);
+
+        let alleNamen = producten.map(function(item) {
+            return item.naam;
+        });
+
+        console.log("Alle namen: ", alleNamen);
+
+        let totaal = producten.reduce(function(totaal, item) {
+            return totaal + item.prijs;
+        }, 0);
+
+        console.log("Totaal: €" + totaal);
+    </script>
+</body>
+</html>
