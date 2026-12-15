@@ -1,0 +1,29 @@
+<!DOCTYPE html>
+<html lang="en">
+<head>
+    <meta charset="UTF-8">
+    <meta name="viewport" content="width=device-width, initial-scale=1.0">
+    <title>Document</title>
+</head>
+<body>
+    <script>
+        let email = "john.doe@example.com";
+
+        let delen = email.split("@");
+
+        let user = delen[0];
+        let domain = delen[1];
+
+        console.log("Username: " + user);
+        console.log("Domain: " + domain);
+
+        let domeinDelen = domain.split(".");
+
+        console.log("Domein delen:", domeinDelen)
+
+        let nieuweEmail = user + "@gmail.com";
+
+        console.log("Nieuwe email: " + nieuweEmail);
+    </script>
+</body>
+</html>
