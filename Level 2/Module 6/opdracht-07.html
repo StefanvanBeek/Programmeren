@@ -1,0 +1,36 @@
+<!DOCTYPE html>
+<html lang="en">
+<head>
+    <meta charset="UTF-8">
+    <meta name="viewport" content="width=device-width, initial-scale=1.0">
+    <title>Document</title>
+</head>
+<body>
+    <script>
+        let winkelwagen = [
+            { product: "Laptop", prijs: 899 },
+            { product: "Muis", prijs: 25 },
+            { product: "Toetsenbord", prijs: 75 },
+            { product: "Monitor", prijs: 250 }
+        ];
+
+        let heeftMuis = winkelwagen.some(function(item) {
+            return item.product === "Muis";
+        });
+
+        console.log("Heeft muis: " + heeftMuis);
+
+        let duurProduct = winkelwagen.find(function(item) {
+            return item.prijs > 100;
+        })
+
+        console.log("Eerste dure product: " + duurProduct.product)
+
+        let indexToetsenbord = winkelwagen.findIndex(function(item) {
+            return item.product === "Toetsenbord";
+        })
+
+        console.log("Index Toetsenbord: " + indexToetsenbord);
+    </script>
+</body>
+</html>
