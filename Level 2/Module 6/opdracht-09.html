@@ -1,0 +1,31 @@
+<!DOCTYPE html>
+<html lang="en">
+<head>
+    <meta charset="UTF-8">
+    <meta name="viewport" content="width=device-width, initial-scale=1.0">
+    <title>Document</title>
+</head>
+<body>
+    <script>
+        let scores = [
+            { naam: "Alice", score: 450 },
+            { naam: "Bob", score: 320 },
+            { naam: "Charlie", score: 580 },
+            { naam: "David", score: 290 }
+        ];
+
+        scores.sort(function(a, b) {
+            return b.score - a.score;
+        });
+
+        console.log("=== TOP 3 ===");
+
+        for (let i = 0; i < 3; i++) {
+            let naam = scores[i].naam;
+            let score = scores[i].score;
+
+            console.log(`${i+1}. ${naam}: ${score} punten`);
+        }
+    </script>
+</body>
+</html>
